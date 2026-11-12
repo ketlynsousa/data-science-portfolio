@@ -9,7 +9,14 @@ This folder contains Jupyter Notebooks, datasets, and practical exercises develo
   * `exercises/`: Hands-on coding exercises (`exercise_01.ipynb` to `exercise_05.ipynb`) applying visualization fundamentals.
   * `resources/`: Datasets related to international immigration (`imigrantes_canada.xlsx`, subsets) and generated plot images (`.png`).
 
+* **`part_2_comparison_and_distribution/`**: Visual techniques for comparing categories and analyzing data distributions using bar/column charts, histograms, boxplots, violin plots, density curves, and text visualization via Word Clouds.
+  * `lessons/`: Guided notebooks (`lesson_01.ipynb` to `lesson_05.ipynb`) exploring sales, demographics, and product metrics, plus an extra lesson (`lesson_extra.ipynb`) introducing text data visualization with the `WordCloud()` method.
+  * `exercises/`: Practical challenges (`exercise_01.ipynb` to `exercise_05.ipynb`) applying comparative and distributional plotting techniques.
+  * `resources/`: Supporting datasets (`relatorio_vendas.xlsx`, `pop_idade.xlsx`, `notas.xlsx`, product measurements) and map assets (`mapa_br.png`).
+
+* **`part_3_composition_and_relationship/`**: *(Upcoming)* Focused on composition charts and relationship mapping between variables.
+
 ## 🛠️ Tools & Libraries
 * **Language:** Python 3.x
-* **Visualization Libraries:** Matplotlib, Seaborn
+* **Visualization Libraries:** Matplotlib, Seaborn, WordCloud
 * **Environment:** Google Colaboratory (`.ipynb`)
