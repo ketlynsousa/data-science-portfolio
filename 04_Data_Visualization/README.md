@@ -14,7 +14,10 @@ This folder contains Jupyter Notebooks, datasets, and practical exercises develo
   * `exercises/`: Practical challenges (`exercise_01.ipynb` to `exercise_05.ipynb`) applying comparative and distributional plotting techniques.
   * `resources/`: Supporting datasets (`relatorio_vendas.xlsx`, `pop_idade.xlsx`, `notas.xlsx`, product measurements) and map assets (`mapa_br.png`).
 
-* **`part_3_composition_and_relationship/`**: *(Upcoming)* Focused on composition charts and relationship mapping between variables.
+* **`part_3_composition_and_relationship/`**: Data composition and relationship analysis using stacked/grouped visuals, proportions, scatter/correlation views, and multi-dimensional comparisons.
+  * `lessons/`: Guided notebooks (`lesson_01.ipynb` to `lesson_05.ipynb`) exploring regional and state-level indicators.
+  * `exercises/`: Practical challenges (`exercise_01.ipynb` to `exercise_05.ipynb`) applying composition and relationship plotting techniques.
+  * `resources/`: Datasets on education and economic indicators (`ideb_reg_2005_2021`, `pib_br_2002_2020_estados`).
 
 ## 🛠️ Tools & Libraries
 * **Language:** Python 3.x
