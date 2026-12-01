@@ -1,0 +1,67 @@
+CREATE TABLE products (
+  ID TEXT PRIMARY KEY,
+  Name VARCHAR(255),
+  Description VARCHAR(255),
+  Price DECIMAL(10,2),
+  Category VARCHAR(50)
+);
+
+CREATE TABLE collaborators (
+    ID TEXT PRIMARY KEY ,
+    Name VARCHAR(255) NOT NULL,
+    Position VARCHAR(100),
+    DateOfHire DATE,
+    Phone VARCHAR(20),
+    Email VARCHAR(100),
+	Street VARCHAR(100) NOT NULL,
+	Neighborhood VARCHAR(100) NOT NULL,
+	City VARCHAR(100) NOT NULL,
+	State VARCHAR(2) NOT NULL,
+	ZIPCode VARCHAR(8) NOT NULL
+);
+
+
+
+CREATE TABLE suppliers (
+    ID TEXT PRIMARY KEY ,
+    Name VARCHAR(255) NOT NULL,
+  	Contact VARCHAR(100) NOT NULL,
+    Phone VARCHAR(20),
+    Email VARCHAR(100),
+	Street VARCHAR(100) NOT NULL,
+	Neighborhood VARCHAR(100) NOT NULL,
+	City VARCHAR(100) NOT NULL,
+	State VARCHAR(2) NOT NULL,
+	ZIPCode VARCHAR(8) NOT NULL
+);
+
+CREATE TABLE clients (
+  ID TEXT NOT NULL,
+  Name VARCHAR(255),
+  Phone VARCHAR(20),
+  Email VARCHAR(100) DEFAULT 'No email',
+  Address VARCHAR(255),
+  PRIMARY KEY (id)
+);
+
+CREATE TABLE orders (
+  ID TEXT PRIMARY KEY,
+  ClientID TEXT,
+  OrderDateTime DATETIME,
+  Status VARCHAR(50),
+  FOREIGN KEY (ClientID) REFERENCES clients(ID) ON DELETE CASCADE
+);
+
+CREATE TABLE ordereditens (
+  OrderID TEXT,
+  ProductID TEXT,
+  Quantity INTEGER,
+  UnitPrice DECIMAL(10,2),
+  PRIMARY KEY (OrderID, ProductID),
+  FOREIGN KEY (OrderID) REFERENCES orders(ID) ON DELETE CASCADE,
+  FOREIGN KEY (ProductID) REFERENCES products(ID) ON DELETE CASCADE
+)
+
+
+
+
