@@ -29,6 +29,12 @@ Welcome to my Data Science portfolio! This repository tracks my journey, project
 * **[`04_Data_Visualization/`](./04_Data_Visualization)**  
   Data story-telling and visual analytics using Matplotlib and Seaborn, covering line plots, distributions, comparisons, and relationship charts.
 
+* **[`05_Data_Science/`](./05_Data_Science)**  
+  Statistical hypothesis testing and exploratory data analysis notebooks using SciPy, Statsmodels, Pandas, and Seaborn.
+
+* **[`06_Streamlit_Interactive_Dashboards/`](./06_Streamlit_Interactive_Dashboards)**  
+  Multipage interactive sales dashboard built with Streamlit and Plotly ([Live App](https://data-science-portfolio-sales-dashboard.streamlit.app/)).
+
 *(Future levels including advanced analytics, statistical modeling, and Machine Learning will be documented as the portfolio expands.)*
 
 ---
